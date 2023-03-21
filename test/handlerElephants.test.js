@@ -23,3 +23,5 @@ describe('Testes da função HandlerElephants', () => {
     expect(handlerElephants('aliá')).toBeNull();
   });
 });
+
+// lint
