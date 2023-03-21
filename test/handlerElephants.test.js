@@ -1,7 +1,7 @@
 const handlerElephants = require('../src/handlerElephants');
 
 describe('Testes da função HandlerElephants', () => {
-it('should return undefined if no parameter is passed', () => {
+  it('should return undefined if no parameter is passed', () => {
     expect(handlerElephants()).toBeUndefined();
   });
   it('should return an error message if a non-string parameter is passed', () => {
